@@ -299,6 +299,8 @@ button {
   font-size: 0.85rem;
   font-weight: 500;
   color: var(--text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: color 0.15s ease, background-color 0.15s ease;
 }
 
@@ -904,10 +906,6 @@ button {
   .exp-timeline-row {
     flex-direction: column;
     gap: 2px;
-  }
-
-  .social-link {
-    overflow-wrap: anywhere;
   }
 
   .contact-email-link {
